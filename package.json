@@ -36,7 +36,7 @@
     "globals": "^17.14.0",
     "prettier": "3.10.1",
     "semantic-release": "26.0.1",
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "yaml": "^2.8.0"
   }
 }
