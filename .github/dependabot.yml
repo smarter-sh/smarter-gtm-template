@@ -9,6 +9,20 @@ updates:
     schedule:
       interval: "monthly"
     target-branch: "alpha"
+    ignore:
+      # Version 10 needs conventional-changelog-writer 9, but the stable
+      # @semantic-release/release-notes-generator (14.x) still installs writer 8,
+      # and the release fails with "Missing helper". Lift this when
+      # release-notes-generator 15 is stable.
+      - dependency-name: "conventional-changelog-conventionalcommits"
+        update-types: ["version-update:semver-major"]
+      # No Dependabot updates of vitest and @vitest/*: update them by hand, together, e.g.
+      #   npm install -D --save-exact vitest@<version> @vitest/coverage-v8@<version>
+      # @vitest/coverage-v8 has an exact peer dependency on vitest. Dependabot bumped only vitest to 5.1.2,
+      # in #29, and left @vitest/coverage-v8 at 5.0.5, so npm ci failed with ERESOLVE in the test and
+      # build workflows. Their versions must move in one change, so they are no longer left to Dependabot.
+      - dependency-name: "vitest"
+      - dependency-name: "@vitest/*"
   - package-ecosystem: "github-actions"
     directory: "/"
     labels:
