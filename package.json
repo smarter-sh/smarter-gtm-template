@@ -20,9 +20,9 @@
     "format": "prettier --write ."
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.3",
+    "@commitlint/cli": "21.3.0",
     "@commitlint/config-angular": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@semantic-release/changelog": "7.0.0",
     "@semantic-release/commit-analyzer": "13.0.1",
@@ -32,8 +32,8 @@
     "@semantic-release/release-notes-generator": "14.1.1",
     "@vitest/coverage-v8": "5.1.2",
     "conventional-changelog-conventionalcommits": "9.3.1",
-    "eslint": "10.16.0",
-    "globals": "^17.14.0",
+    "eslint": "10.13.0",
+    "globals": "^17.15.0",
     "prettier": "3.10.1",
     "semantic-release": "26.0.1",
     "vitest": "5.1.2",
