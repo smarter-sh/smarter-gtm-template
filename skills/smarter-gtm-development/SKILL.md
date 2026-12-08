@@ -50,7 +50,8 @@ every `require()`d api has its permission.
 
 ## Releasing to the Gallery
 
-semantic-release tags the repository. Then, by hand: add the release commit's
+semantic-release tags the repository; only a release on `main` makes a release
+commit (prereleases are never Gallery releases). Then, by hand: add the release commit's
 sha and notes at the top of `metadata.yaml`'s `versions`
 (`doc/adr/008-gallery.md`). Remind the user; never invent a sha.
 
